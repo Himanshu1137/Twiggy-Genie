@@ -1,6 +1,6 @@
 import { EventEmitter } from 'node:events';
 import { CONFIG, ORDER_PROGRESSION, type OrderStatus } from '../config.js';
-import { getDb } from '../db/schema.js';
+import { getDb } from '../../../sqlite/schema.js';
 import type { OrderDTO } from '../types.js';
 
 const STATUS_NOTES: Record<OrderStatus, string> = {

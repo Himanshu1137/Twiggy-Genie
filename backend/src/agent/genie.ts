@@ -1,5 +1,5 @@
 import { CONFIG } from '../config.js';
-import { getDb } from '../db/schema.js';
+import { getDb } from '../../../sqlite/schema.js';
 import { openUserMcpSession } from '../mcp/client.js';
 import { getUsualPreferences } from '../services/commerce.js';
 import type { ToolTraceEntry, UserProfile } from '../types.js';

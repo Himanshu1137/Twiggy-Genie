@@ -1,8 +1,10 @@
 {
   "folders": [
     {
+      "name": "Twiggy Genie (Root)",
       "path": "."
-    }
+    },
+  
   ],
   "settings": {
     "files.exclude": {
@@ -11,4 +13,3 @@
     }
   }
 }
-

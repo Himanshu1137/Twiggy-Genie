@@ -1,5 +1,5 @@
 import { CONFIG } from '../config.js';
-import { getDb } from '../db/schema.js';
+import { getDb } from '../../../sqlite/schema.js';
 import { GuardrailError, normalizeAllergens, normalizeDiet } from '../guardrails.js';
 import type { UserProfile } from '../types.js';
 import { generateId, generateOpaqueToken, hashPassword, hashToken, verifyPassword } from '../utils/auth.js';

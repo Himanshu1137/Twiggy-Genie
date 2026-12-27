@@ -1,5 +1,5 @@
 import { CANCELLABLE_STATUSES, CONFIG, type OrderStatus } from '../config.js';
-import { getDb } from '../db/schema.js';
+import { getDb } from '../../../sqlite/schema.js';
 import {
   GuardrailError,
   assertDishSafeForUser,

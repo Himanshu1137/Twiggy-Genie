@@ -1,14 +1,18 @@
 services:
   - type: web
-    name: twiggy-genie
+    name: twiggy-genie-backend
     runtime: docker
     plan: free
+    dockerfilePath: backend/Dockerfile
+    dockerContext: .
     healthCheckPath: /api/health
     envVars:
       - key: PORT
         value: 3000
       - key: DATABASE_PATH
-        value: /app/data/twiggy.db
+        value: sqlite/twiggy.db
+      - key: FRONTEND_URL
+        sync: false
       - key: ORDER_SIM_INTERVAL_MS
         value: 15000
       - key: GEMINI_API_KEY
@@ -19,4 +23,3 @@ services:
         sync: false
       - key: OPENAI_API_KEY
         sync: false
-

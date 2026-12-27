@@ -1,8 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import type { DatabaseSync } from 'node:sqlite';
-import { CITIES, CONFIG } from '../config.js';
-import { hashPassword } from '../utils/auth.js';
+import { CITIES, CONFIG } from '../backend/src/config.js';
+import { hashPassword } from '../backend/src/utils/auth.js';
 
 interface RawRestaurant {
   id: string;

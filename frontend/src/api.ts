@@ -12,6 +12,17 @@ import type {
 
 const TOKEN_KEY = 'twiggy_genie_token';
 
+/**
+ * In production on Vercel, set VITE_API_BASE_URL to your Render backend URL
+ * (e.g. https://twiggy-genie-backend.onrender.com).
+ * In local dev/same-origin mode, leave it empty so relative /api calls work directly.
+ */
+export const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL ?? '').trim().replace(/\/+$/, '');
+
+export function apiUrl(path: string): string {
+  return `${API_BASE_URL}${path}`;
+}
+
 export function getStoredToken(): string | null {
   try {
     return localStorage.getItem(TOKEN_KEY);
@@ -37,7 +48,7 @@ async function request<T>(path: string, options: RequestInit = {}): Promise<T> {
   };
   if (token) headers.Authorization = `Bearer ${token}`;
 
-  const res = await fetch(path, { ...options, headers });
+  const res = await fetch(apiUrl(path), { ...options, headers });
   const data = await res.json().catch(() => ({}));
   if (!res.ok) {
     const errMsg = data?.error?.message || `Request failed (${res.status})`;
@@ -191,7 +202,7 @@ export async function streamChatMessage(
   handlers: ChatStreamHandlers
 ): Promise<void> {
   const token = getStoredToken();
-  const res = await fetch('/api/chat/stream', {
+  const res = await fetch(apiUrl('/api/chat/stream'), {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',

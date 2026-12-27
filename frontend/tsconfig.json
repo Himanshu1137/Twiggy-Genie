@@ -13,6 +13,6 @@
     "jsx": "react-jsx",
     "strict": true
   },
-  "include": ["web/src"]
+  "include": ["src"]
 }
 

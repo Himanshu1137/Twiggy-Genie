@@ -3,8 +3,8 @@ import cors from 'cors';
 import fs from 'node:fs';
 import path from 'node:path';
 import { CONFIG } from './config.js';
-import { getDb } from './db/schema.js';
-import { seedDatabase } from './db/seed.js';
+import { getDb } from '../../sqlite/schema.js';
+import { seedDatabase } from '../../sqlite/seed.js';
 import { handleMcpHttpRequest } from './mcp/server.js';
 import { createApiRouter } from './routes/api.js';
 import { orderSimulator } from './services/orderSimulator.js';
@@ -15,7 +15,20 @@ export function createApp() {
   orderSimulator.resumeActiveOrders();
 
   const app = express();
-  app.use(cors());
+  app.set('trust proxy', 1);
+
+  const allowedOrigins = CONFIG.frontendUrl
+    ? CONFIG.frontendUrl.split(',').map((s) => s.trim()).filter(Boolean)
+    : [];
+
+  app.use(
+    cors({
+      origin: allowedOrigins.length > 0 ? allowedOrigins : true,
+      credentials: false,
+      allowedHeaders: ['Content-Type', 'Authorization', 'Accept', 'Mcp-Session-Id'],
+      exposedHeaders: ['Mcp-Session-Id'],
+    })
+  );
   app.use(express.json({ limit: '1mb' }));
 
   // REST API + eval token endpoint
@@ -26,7 +39,7 @@ export function createApp() {
     void handleMcpHttpRequest(req, res);
   });
 
-  // Production React SPA static hosting
+  // Serve built frontend locally when present; on Render (API-only) return JSON info
   if (fs.existsSync(CONFIG.webDistDir)) {
     app.use(express.static(CONFIG.webDistDir));
     app.get(/^(?!\/api|\/mcp).*/, (_req, res) => {
@@ -36,9 +49,9 @@ export function createApp() {
     app.get('/', (_req, res) => {
       res.json({
         name: 'Twiggy Genie API & MCP Server',
+        healthEndpoint: '/api/health',
         mcpEndpoint: '/mcp',
         evalTokenEndpoint: 'POST /api/eval/token',
-        status: 'Web UI not built yet — run npm run build:web',
       });
     });
   }
@@ -46,13 +59,14 @@ export function createApp() {
   return app;
 }
 
-const isMainModule = process.argv[1] && path.resolve(process.argv[1]).endsWith('index.js')
-  || process.argv[1] && path.resolve(process.argv[1]).endsWith('index.ts');
+const isMainModule =
+  (process.argv[1] && path.resolve(process.argv[1]).endsWith('index.js')) ||
+  (process.argv[1] && path.resolve(process.argv[1]).endsWith('index.ts'));
 
 if (isMainModule) {
   const app = createApp();
-  app.listen(CONFIG.port, () => {
-    console.log(`Twiggy Genie server listening on http://localhost:${CONFIG.port}`);
+  app.listen(CONFIG.port, '0.0.0.0', () => {
+    console.log(`Twiggy Genie backend listening on http://localhost:${CONFIG.port}`);
     console.log(`Remote MCP endpoint (Streamable HTTP): http://localhost:${CONFIG.port}/mcp`);
     console.log(`Eval token endpoint: POST http://localhost:${CONFIG.port}/api/eval/token`);
   });

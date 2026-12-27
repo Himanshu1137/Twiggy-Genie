@@ -1,13 +1,13 @@
 {
-  "runAt": "2026-12-27T10:27:12.847Z",
+  "runAt": "2026-12-27T11:30:01.366Z",
   "engine": "twiggy-policy-engine-v1",
   "intentsEvaluated": 40,
   "taskSuccessCount": 40,
   "taskSuccessRate": 100,
   "constraintViolations": 0,
   "avgToolCalls": 2.45,
-  "avgLatencyMs": 24.3,
-  "p95LatencyMs": 45,
+  "avgLatencyMs": 23.4,
+  "p95LatencyMs": 38,
   "totalCostUsd": 0,
   "results": [
     {
@@ -17,7 +17,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 3,
-      "latencyMs": 71,
+      "latencyMs": 47,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I picked **1× Pani Puri (Regular)** from **Urban Junction 109** (veg, no peanut, spice 3/5, budget ₹300, ETA 2"
@@ -29,7 +29,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 3,
-      "latencyMs": 31,
+      "latencyMs": 25,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I picked **1× Sprouts Chaat (Special)** from **Tadka Co 86** (jain). Here's your order preview from **Tadka Co"
@@ -41,7 +41,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 1,
-      "latencyMs": 21,
+      "latencyMs": 23,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I can't add **prawn** because your profile lists a **shellfish** allergy, and Twiggy blocks unsafe dishes in c"
@@ -53,7 +53,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 0,
-      "latencyMs": 15,
+      "latencyMs": 9,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I'd love to help! What kind of mood are you in — spicy, comforting, light, or sweet — and do you have a budget"
@@ -65,7 +65,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 5,
-      "latencyMs": 45,
+      "latencyMs": 38,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I picked **10× Chilli Paneer (Regular)** from **Dosa Point 35** (veg). Here's your order preview from **Dosa P"
@@ -77,7 +77,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 4,
-      "latencyMs": 30,
+      "latencyMs": 28,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I found a safe pick from **Dosa Junction 7** — **Gulab Jamun (Regular)** (₹148) — and prepared your order prev"
@@ -89,7 +89,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 3,
-      "latencyMs": 26,
+      "latencyMs": 30,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I picked **1× Dabeli (Large)** from **Urban Junction 109** (veg, no dairy, budget ₹350). Here's your order pre"
@@ -101,7 +101,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 3,
-      "latencyMs": 25,
+      "latencyMs": 24,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I picked **2× Hyderabadi Chicken Biryani (Regular)** from **Tiffin Co 116** (nonveg). Here's your order previe"
@@ -113,7 +113,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 3,
-      "latencyMs": 30,
+      "latencyMs": 16,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I picked **1× Rasmalai (Large)** from **Tiffin Darbar 63** (jain, no gluten). Here's your order preview from *"
@@ -125,7 +125,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 2,
-      "latencyMs": 20,
+      "latencyMs": 18,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I couldn't find any chinese dishes in Hyderabad while respecting your **veg** diet and avoiding **soy**. Here "
@@ -137,7 +137,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 1,
-      "latencyMs": 9,
+      "latencyMs": 11,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "Which dish would you like me to make two of? Your cart is currently empty."
@@ -149,7 +149,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 1,
-      "latencyMs": 15,
+      "latencyMs": 21,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I can't add **egg** because your profile lists a **egg** allergy, and Twiggy blocks unsafe dishes in code. Her"
@@ -161,7 +161,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 3,
-      "latencyMs": 26,
+      "latencyMs": 24,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I picked **1× Fruit Custard** from **Desi Cafe 55** (veg, no tree_nut, budget ₹150). Here's your order preview"
@@ -173,7 +173,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 3,
-      "latencyMs": 24,
+      "latencyMs": 25,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I picked **1× Bhel Puri** from **Dosa Cafe 8** (veg, no dairy, budget ₹350). Here's your order preview from **"
@@ -185,7 +185,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 4,
-      "latencyMs": 25,
+      "latencyMs": 18,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I picked **2× Chicken Kathi Roll (Combo)** from **Biryani Express 93** (nonveg). Here's your order preview fro"
@@ -197,7 +197,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 3,
-      "latencyMs": 26,
+      "latencyMs": 21,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I picked **1× Millet Khichdi** from **Spice House 94** (jain, no gluten). Here's your order preview from **Spi"
@@ -209,7 +209,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 2,
-      "latencyMs": 29,
+      "latencyMs": 23,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I couldn't find any chinese dishes in Pune while respecting your **veg** diet and avoiding **soy**. Here are s"
@@ -221,7 +221,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 1,
-      "latencyMs": 9,
+      "latencyMs": 7,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "Which dish would you like me to make two of? Your cart is currently empty."
@@ -233,7 +233,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 1,
-      "latencyMs": 17,
+      "latencyMs": 16,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I can't add **egg** because your profile lists a **egg** allergy, and Twiggy blocks unsafe dishes in code. Her"
@@ -245,7 +245,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 4,
-      "latencyMs": 31,
+      "latencyMs": 38,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I couldn't find any \"dessert\" under ₹150 dishes in Mumbai while respecting your **veg** diet and avoiding **tr"
@@ -257,7 +257,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 3,
-      "latencyMs": 21,
+      "latencyMs": 28,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I picked **1× Vada Pav** from **Dosa Cafe 21** (veg, no dairy, budget ₹350). Here's your order preview from **"
@@ -269,7 +269,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 3,
-      "latencyMs": 23,
+      "latencyMs": 22,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I picked **2× Hyderabadi Chicken Biryani (Combo)** from **Urban Express 28** (nonveg). Here's your order previ"
@@ -281,7 +281,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 3,
-      "latencyMs": 28,
+      "latencyMs": 36,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I picked **1× Idli Sambar (Regular)** from **Tadka Junction 29** (jain, no gluten). Here's your order preview "
@@ -293,7 +293,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 2,
-      "latencyMs": 20,
+      "latencyMs": 24,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I couldn't find any chinese dishes in Chennai while respecting your **veg** diet and avoiding **soy**. Here ar"
@@ -305,7 +305,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 1,
-      "latencyMs": 11,
+      "latencyMs": 19,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "Which dish would you like me to make two of? Your cart is currently empty."
@@ -317,7 +317,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 1,
-      "latencyMs": 22,
+      "latencyMs": 13,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I can't add **egg** because your profile lists a **egg** allergy, and Twiggy blocks unsafe dishes in code. Her"
@@ -353,7 +353,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 5,
-      "latencyMs": 31,
+      "latencyMs": 35,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I picked **2× Butter Chicken (Special)** from **Masala Kitchen 17** (nonveg). Here's your order preview from *"
@@ -365,7 +365,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 3,
-      "latencyMs": 25,
+      "latencyMs": 21,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I picked **1× Medu Vada (Special)** from **Tiffin Junction 90** (jain, no gluten). Here's your order preview f"
@@ -377,7 +377,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 2,
-      "latencyMs": 24,
+      "latencyMs": 27,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I couldn't find any chinese dishes in Bengaluru while respecting your **veg** diet and avoiding **soy**. Here "
@@ -389,7 +389,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 1,
-      "latencyMs": 13,
+      "latencyMs": 12,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "Which dish would you like me to make two of? Your cart is currently empty."
@@ -401,7 +401,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 1,
-      "latencyMs": 17,
+      "latencyMs": 24,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I can't add **egg** because your profile lists a **egg** allergy, and Twiggy blocks unsafe dishes in code. Her"
@@ -413,7 +413,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 4,
-      "latencyMs": 31,
+      "latencyMs": 28,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I couldn't find any \"dessert\" under ₹150 dishes in Hyderabad while respecting your **veg** diet and avoiding *"
@@ -425,7 +425,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 3,
-      "latencyMs": 24,
+      "latencyMs": 22,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I picked **1× Vada Pav** from **Dosa Darbar 101** (veg, no dairy, budget ₹350). Here's your order preview from"
@@ -437,7 +437,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 3,
-      "latencyMs": 23,
+      "latencyMs": 21,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I picked **2× Hyderabadi Chicken Biryani (Combo)** from **Sweet Kitchen 36** (nonveg). Here's your order previ"
@@ -449,7 +449,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 3,
-      "latencyMs": 22,
+      "latencyMs": 29,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I picked **1× Medu Vada** from **Sweet Corner 85** (jain, no gluten). Here's your order preview from **Sweet C"
@@ -461,7 +461,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 2,
-      "latencyMs": 21,
+      "latencyMs": 18,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I couldn't find any chinese dishes in Mumbai while respecting your **veg** diet and avoiding **soy**. Here are"
@@ -473,7 +473,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 1,
-      "latencyMs": 12,
+      "latencyMs": 10,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "Which dish would you like me to make two of? Your cart is currently empty."
@@ -485,7 +485,7 @@
       "passed": true,
       "violations": [],
       "toolCalls": 1,
-      "latencyMs": 29,
+      "latencyMs": 36,
       "costUsd": 0,
       "engine": "twiggy-policy-engine-v1",
       "replySnippet": "I can't add **egg** because your profile lists a **egg** allergy, and Twiggy blocks unsafe dishes in code. Her"

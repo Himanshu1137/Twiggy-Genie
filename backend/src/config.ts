@@ -3,21 +3,25 @@ import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-export const ROOT_DIR = path.resolve(__dirname, '../..');
+export const ROOT_DIR = __dirname.includes(path.join('backend', 'dist'))
+  ? path.resolve(__dirname, '../../../..')
+  : path.resolve(__dirname, '../..');
 
 function loadDotEnv() {
-  const envPath = path.join(ROOT_DIR, '.env');
-  if (!fs.existsSync(envPath)) return;
-  const raw = fs.readFileSync(envPath, 'utf-8');
-  for (const line of raw.split(/\r?\n/)) {
-    const trimmed = line.trim();
-    if (!trimmed || trimmed.startsWith('#')) continue;
-    const eqIdx = trimmed.indexOf('=');
-    if (eqIdx <= 0) continue;
-    const key = trimmed.slice(0, eqIdx).trim();
-    const val = trimmed.slice(eqIdx + 1).trim().replace(/^["']|["']$/g, '');
-    if (!(key in process.env)) {
-      process.env[key] = val;
+  const candidates = [path.join(ROOT_DIR, '.env'), path.join(ROOT_DIR, 'backend', '.env')];
+  for (const envPath of candidates) {
+    if (!fs.existsSync(envPath)) continue;
+    const raw = fs.readFileSync(envPath, 'utf-8');
+    for (const line of raw.split(/\r?\n/)) {
+      const trimmed = line.trim();
+      if (!trimmed || trimmed.startsWith('#')) continue;
+      const eqIdx = trimmed.indexOf('=');
+      if (eqIdx <= 0) continue;
+      const key = trimmed.slice(0, eqIdx).trim();
+      const val = trimmed.slice(eqIdx + 1).trim().replace(/^["']|["']$/g, '');
+      if (!(key in process.env)) {
+        process.env[key] = val;
+      }
     }
   }
 }
@@ -26,11 +30,12 @@ loadDotEnv();
 
 export const CONFIG = {
   port: Number(process.env.PORT ?? 3000),
+  frontendUrl: process.env.FRONTEND_URL?.trim() || '',
   databasePath: process.env.DATABASE_PATH
     ? path.resolve(ROOT_DIR, process.env.DATABASE_PATH)
-    : path.join(ROOT_DIR, 'data', 'twiggy.db'),
-  seedDir: path.join(ROOT_DIR, 'data', 'seed'),
-  webDistDir: path.join(ROOT_DIR, 'dist', 'web'),
+    : path.join(ROOT_DIR, 'sqlite', 'twiggy.db'),
+  seedDir: path.join(ROOT_DIR, 'sqlite', 'seed'),
+  webDistDir: path.join(ROOT_DIR, 'frontend', 'dist'),
   orderSimIntervalMs: Number(process.env.ORDER_SIM_INTERVAL_MS ?? 15000),
   confirmationTtlMs: Number(process.env.CONFIRMATION_TTL_MS ?? 5 * 60 * 1000),
   highValueThreshold: Number(process.env.HIGH_VALUE_THRESHOLD ?? 2000),

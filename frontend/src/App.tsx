@@ -15,7 +15,7 @@ import {
   VolumeX,
   ClipboardList,
 } from 'lucide-react';
-import { api, getStoredToken, setStoredToken, streamChatMessage } from './api';
+import { api, apiUrl, getStoredToken, setStoredToken, streamChatMessage } from './api';
 import { AuthView } from './components/AuthView';
 import { CartOrderPanel } from './components/CartOrderPanel';
 import { GroupOrderView } from './components/GroupOrderView';
@@ -159,7 +159,7 @@ export const App: React.FC = () => {
     if (!user) return;
     const token = getStoredToken();
     if (!token) return;
-    const es = new EventSource(`/api/orders/stream?token=${encodeURIComponent(token)}`);
+    const es = new EventSource(apiUrl(`/api/orders/stream?token=${encodeURIComponent(token)}`));
     es.addEventListener('order_update', (ev) => {
       try {
         const updated = JSON.parse((ev as MessageEvent).data) as Order;

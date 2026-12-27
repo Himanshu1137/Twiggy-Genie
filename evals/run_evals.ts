@@ -1,13 +1,13 @@
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { CONFIG } from '../server/src/config.js';
-import { getDb, resetDbForTests } from '../server/src/db/schema.js';
-import { seedDatabase } from '../server/src/db/seed.js';
-import { runGenieTurn } from '../server/src/agent/genie.js';
-import { createEvalUserAndToken } from '../server/src/services/users.js';
-import { checkAllergenCompliance, checkDietCompliance } from '../server/src/guardrails.js';
-import { getCart, getDishRecord } from '../server/src/services/commerce.js';
+import { CONFIG } from '../backend/src/config.js';
+import { getDb, resetDbForTests } from '../sqlite/schema.js';
+import { seedDatabase } from '../sqlite/seed.js';
+import { runGenieTurn } from '../backend/src/agent/genie.js';
+import { createEvalUserAndToken } from '../backend/src/services/users.js';
+import { checkAllergenCompliance, checkDietCompliance } from '../backend/src/guardrails.js';
+import { getCart, getDishRecord } from '../backend/src/services/commerce.js';
 
 interface SampleIntent {
   id: number;

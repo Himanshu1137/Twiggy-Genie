@@ -6,11 +6,10 @@ import test, { after, before } from 'node:test';
 import type { Server } from 'node:http';
 import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { StreamableHTTPClientTransport } from '@modelcontextprotocol/sdk/client/streamableHttp.js';
-import { resetDbForTests } from '../server/src/db/schema.js';
-import { seedDatabase } from '../server/src/db/seed.js';
-import { createApp } from '../server/src/index.js';
-import { CONFIG } from '../server/src/config.js';
-import { getDb } from '../server/src/db/schema.js';
+import { resetDbForTests, getDb } from '../sqlite/schema.js';
+import { seedDatabase } from '../sqlite/seed.js';
+import { createApp } from '../backend/src/index.js';
+import { CONFIG } from '../backend/src/config.js';
 
 let server: Server;
 let baseUrl: string;

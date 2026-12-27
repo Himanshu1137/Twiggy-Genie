@@ -1,7 +1,7 @@
 import { DatabaseSync } from 'node:sqlite';
 import fs from 'node:fs';
 import path from 'node:path';
-import { CONFIG } from '../config.js';
+import { CONFIG } from '../backend/src/config.js';
 
 let dbInstance: DatabaseSync | null = null;
 

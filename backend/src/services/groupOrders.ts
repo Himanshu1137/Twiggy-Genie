@@ -1,5 +1,5 @@
 import crypto from 'node:crypto';
-import { getDb } from '../db/schema.js';
+import { getDb } from '../../../sqlite/schema.js';
 import { GuardrailError, assertDishSafeForUser } from '../guardrails.js';
 import type { UserProfile } from '../types.js';
 import { generateId } from '../utils/auth.js';
