@@ -1,0 +1,30 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Twiggy Genie",
+      "type": "shell",
+      "command": "npm run build",
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": ["$tsc"]
+    },
+    {
+      "label": "Start Server (Production)",
+      "type": "shell",
+      "command": "npm start",
+      "isBackground": true
+    },
+    {
+      "label": "Run Integration Tests",
+      "type": "shell",
+      "command": "npm test",
+      "group": { "kind": "test", "isDefault": true }
+    },
+    {
+      "label": "Run 40-Intent Evals",
+      "type": "shell",
+      "command": "npm run eval"
+    }
+  ]
+}
+

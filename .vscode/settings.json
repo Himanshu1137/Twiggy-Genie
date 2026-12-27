@@ -1,0 +1,15 @@
+{
+  "files.exclude": {
+    "**/*.db-shm": true,
+    "**/*.db-wal": true
+  },
+  "search.exclude": {
+    "node_modules": true,
+    "dist": true,
+    "data/raw": true
+  },
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "editor.tabSize": 2,
+  "editor.formatOnSave": true
+}
+

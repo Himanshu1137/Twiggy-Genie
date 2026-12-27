@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+dist/
+
+# Local DB & env
+*.db
+*.db-wal
+*.db-shm
+.env
+.env.local
+
+# Logs & temp
+*.log
+evals/results.local.json
+
